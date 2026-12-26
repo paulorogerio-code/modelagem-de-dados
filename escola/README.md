@@ -1,13 +1,5 @@
 # Escola
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Aluno, turma, disciplina, professor e nota parecem simples até alguém perguntar: um aluno pode estar em duas turmas? Um professor dá a mesma disciplina para turmas diferentes? A nota pertence ao aluno ou à matrícula dele na disciplina?
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Modelagem começa nessas perguntas, não no desenho das tabelas.
