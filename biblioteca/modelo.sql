@@ -1,0 +1,3 @@
+CREATE TABLE autores (id INTEGER PRIMARY KEY, nome TEXT NOT NULL);
+CREATE TABLE livros (id INTEGER PRIMARY KEY, titulo TEXT NOT NULL, autor_id INTEGER REFERENCES autores(id));
+CREATE TABLE emprestimos (id INTEGER PRIMARY KEY, livro_id INTEGER REFERENCES livros(id), aluno TEXT NOT NULL, data_emprestimo TEXT NOT NULL);
