@@ -1,12 +1,7 @@
-# Mistério SQL: O Troféu Sumiu
+# Mistério SQL: o troféu sumiu
 
-Projeto original em português para praticar SQL investigando um caso fictício numa escola.
+O troféu da sala de robótica desapareceu entre 18h e 19h. Você tem pessoas, acessos e objetos registrados num banco SQLite.
 
-## Como jogar
-1. Abra `banco.sql` num SQLite.
-2. Leia as pistas em `pistas.md`.
-3. Escreva consultas para descobrir quem levou o troféu.
-4. Confira a solução só no final.
+Leia as pistas, monte consultas aos poucos e cruze horário, crachá, mochila e laboratório. A resposta final precisa vir acompanhada da consulta que prova a conclusão.
 
-## Você pratica
-SELECT, WHERE, JOIN, GROUP BY, ORDER BY e raciocínio investigativo.
+Se quiser jogar pelo terminal, rode `python jogo.py`. O SQL continua sendo o coração da investigação.

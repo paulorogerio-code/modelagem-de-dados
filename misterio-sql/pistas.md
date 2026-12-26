@@ -1,11 +1,12 @@
-# 10 pistas
-1. Troféu sumiu sala robótica 18h-19h.
-2. Câmera registrou entradas.
-3. Só crachá ativo abria porta.
-4. Quem entrou antes 18h saiu com turma.
-5. Suspeito acessou laboratório 2 depois.
-6. Troféu apareceu armário laboratório 2.
-7. Câmera corredor viu mochila azul.
-8. Só uma pessoa mochila azul tinha crachá ativo.
-9. Mensagem anônima citou horário 18:20.
-10. Consulta final deve cruzar pessoas, acessos e objetos.
+# Dez pistas
+
+1. O troféu sumiu da sala de robótica entre 18h e 19h.
+2. A câmera registrou quem entrou e saiu.
+3. Só crachá ativo abria a porta.
+4. Quem entrou antes das 18h saiu junto com a turma.
+5. O suspeito passou pelo laboratório 2 depois do sumiço.
+6. O troféu foi encontrado num armário do laboratório 2.
+7. A câmera do corredor viu uma mochila azul.
+8. Entre as pessoas de mochila azul, só uma tinha crachá ativo.
+9. Uma mensagem anônima citou o horário de 18h20.
+10. Para fechar o caso, cruze pessoas, acessos e objetos numa consulta.
