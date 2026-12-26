@@ -1,13 +1,5 @@
 # Biblioteca
 
-## Objetivo
-Aprender o conceito com um exemplo pequeno e alterável.
+Modele livros, exemplares, alunos e empréstimos. Repare que livro e exemplar não são a mesma coisa: a biblioteca pode ter três exemplares do mesmo título, e só um deles está emprestado.
 
-## Atividade
-- Leia o exemplo.
-- Rode ou simule passo a passo.
-- Faça a alteração proposta pelo professor.
-- Explique com suas palavras o que mudou.
-
-## Desafio
-Crie uma variação própria e registre no GitHub com commit claro.
+Essa diferença pequena muda a modelagem inteira.
